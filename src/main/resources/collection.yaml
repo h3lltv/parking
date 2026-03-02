@@ -1,0 +1,398 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: ParkingLot Admin API
+meta:
+  id: wrk_58e0d8a1faa843c286ff1087a8c30345
+  created: 1772364109260
+  modified: 1772364109260
+  description: ""
+collection:
+  - name: ParkingLot Admin API
+    meta:
+      id: fld_281e617412c943cdac4addda3c7b6ecd
+      created: 1772364109261
+      modified: 1772364109261
+      sortKey: -1772364107797
+      description: Admin endpoints for managing parking lots, levels, and slots
+    children:
+      - url: "{{_['baseUrl']}}/admin/parking-lots"
+        name: Create Parking Lot
+        meta:
+          id: req_87d156f80af74ac4af8b764609de3ceb
+          created: 1772364109262
+          modified: 1772373217500
+          isPrivate: false
+          description: ""
+          sortKey: -1772364107796
+        method: POST
+        body:
+          mimeType: text/plain
+          text: |-
+            {
+                "name": "Central P1ar1k1ing1 1/1"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: Authorization
+            value: Basic YWRtaW46YWRtaW4=
+            disabled: true
+        authentication:
+          type: basic
+          useISO88591: false
+          username: admin
+          password: admin
+          disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{_['baseUrl']}}/admin/parking-lots/61b47e9d-840b-4cf1-a444-77886767a698/\
+          levels"
+        name: Add Level
+        meta:
+          id: req_3e1fc0fc46894ca9841da61722abccb2
+          created: 1772364109263
+          modified: 1772374202669
+          isPrivate: false
+          description: ""
+          sortKey: -1772364107794
+        method: POST
+        body:
+          mimeType: text/plain
+          text: |-
+            {
+                "levelNumber": 2
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: Authorization
+            value: Basic YWRtaW46YWRtaW4=
+        authentication:
+          type: basic
+          username: admin
+          password: admin
+          disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{_['baseUrl']}}/admin/parking-lots/229f20c3-55ec-47e2-819a-9d9136baf42b"
+        name: Delete Parking Lot
+        meta:
+          id: req_6270c84d0c26499099e52a6b1395324e
+          created: 1772364109263
+          modified: 1772372673155
+          isPrivate: false
+          description: ""
+          sortKey: -1772364107795
+        method: DELETE
+        parameters:
+          - name: "{{ _.lotId }}"
+            value: 229f20c3-55ec-47e2-819a-9d9136baf42b
+            description: ""
+            disabled: true
+        headers:
+          - name: Authorization
+            value: Basic YWRtaW46YWRtaW4=
+        authentication:
+          type: basic
+          username: admin
+          password: admin
+          disabled: true
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{_['baseUrl']}}/admin/parking-lots/levels/{{_['levelId']}}"
+        name: Delete Level
+        meta:
+          id: req_01c3ad0b29bf432daf8e852d26292399
+          created: 1772364109264
+          modified: 1772364109264
+          isPrivate: false
+          description: ""
+          sortKey: -1772364107793
+        method: DELETE
+        headers:
+          - name: Authorization
+            value: Basic YWRtaW46YWRtaW4=
+        authentication:
+          type: basic
+          username: admin
+          password: admin
+          disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{_['baseUrl']}}/admin/parking-lots/levels/4fd203f0-3d54-45dd-b8ea-e60b92\
+          c88721/slots"
+        name: Add Slot
+        meta:
+          id: req_16635fb9250a40a39e5b4e09c6ae02a9
+          created: 1772364109265
+          modified: 1772378414247
+          isPrivate: false
+          description: ""
+          sortKey: -1772364107792
+        method: POST
+        body:
+          mimeType: text/plain
+          text: |-
+            {
+                "slotNumber": "A3",
+                "slotType": "COMPACT"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: Authorization
+            value: Basic YWRtaW46YWRtaW4=
+        authentication:
+          type: basic
+          username: admin
+          password: admin
+          disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{_['baseUrl']}}/admin/parking-lots/slots/34b433fd-bbf6-45e3-89c6-d914fea\
+          b665b"
+        name: Delete Slot
+        meta:
+          id: req_88f75001c1f04a209dcf4fbe97ec4eff
+          created: 1772364109265
+          modified: 1772365769853
+          isPrivate: false
+          description: ""
+          sortKey: -1772364107791
+        method: DELETE
+        headers:
+          - name: Authorization
+            value: Basic YWRtaW46YWRtaW4=
+        authentication:
+          type: basic
+          username: admin
+          password: admin
+          disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{_['baseUrl']}}/admin/parking-lots/slots/7946816a-08cb-452e-b5f1-f663f4c\
+          0eefd/status"
+        name: Update Slot Status
+        meta:
+          id: req_ea6877d73c1e4286a8e0231c22b9fb8f
+          created: 1772364109266
+          modified: 1772365812584
+          isPrivate: false
+          description: ""
+          sortKey: -1772364107790
+        method: PATCH
+        body:
+          mimeType: text/plain
+          text: |-
+            {
+                "status": "RESERVED"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: Authorization
+            value: Basic YWRtaW46YWRtaW4=
+        authentication:
+          type: basic
+          username: admin
+          password: admin
+          disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{_['baseUrl']}}/parking/slots/available"
+        name: Get Available Slots
+        meta:
+          id: req_e5c17487704843629e3a6a3a3e4bd976
+          created: 1772378886032
+          modified: 1772378917307
+          isPrivate: false
+          description: ""
+          sortKey: -1772364107795.5
+        method: GET
+        headers:
+          - name: Authorization
+            value: Basic YWRtaW46YWRtaW4=
+            disabled: true
+        authentication:
+          type: basic
+          useISO88591: false
+          username: admin
+          password: admin
+          disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+    environment:
+      baseUrl: http://localhost:8080
+      lotId: ""
+      levelId: ""
+      slotId: ""
+  - name: Smart Parking API
+    meta:
+      id: fld_59c91cfb103041eabd9ff0e252107fe8
+      created: 1772368469268
+      modified: 1772368469268
+      sortKey: -1772368467939
+      description: Postman collection for Vehicle Check-in/Check-out API
+    children:
+      - url: "{{_['base_url']}}/parking/check-in"
+        name: Check-in Vehicle
+        meta:
+          id: req_1547dfa216bd440bb1ac8fea7a78673e
+          created: 1772368469269
+          modified: 1772379281204
+          isPrivate: false
+          description: ""
+          sortKey: -1772368467938
+        method: POST
+        body:
+          mimeType: text/plain
+          text: |-
+            {
+              "licensePlate": "ABC-123456",
+              "vehicleType": "MOTORCYCLE"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: Authorization
+            value: Basic {{user_auth}}
+            disabled: true
+        authentication:
+          type: basic
+          username: user
+          password: user
+          disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{_['base_url']}}/parking/check-out/ABC-1213"
+        name: Check-out Vehicle
+        meta:
+          id: req_836e915c895d4d1d9607168b3e61cbd7
+          created: 1772368469274
+          modified: 1772378271983
+          isPrivate: false
+          description: ""
+          sortKey: -1772368467937
+        method: POST
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: Authorization
+            value: Basic {{user_auth}}
+        authentication:
+          type: basic
+          username: ""
+          password: ""
+          disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{base_url}}/parking/sessions/active"
+        name: Get Active Sessions
+        meta:
+          id: req_437d93d4b1a54fa184b0347fd3dab742
+          created: 1772368469275
+          modified: 1772372615940
+          isPrivate: false
+          description: ""
+          sortKey: -1772368467936
+        method: GET
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: Authorization
+            value: Basic {{user_auth}}
+        authentication:
+          type: none
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+    environment:
+      base_url: http://localhost:8080
+      user_auth: YWRtaW46YWRtaW4=
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_2be4819f2520dc239c21fd5c6d1bbf3a85273466
+    created: 1772364109269
+    modified: 1772377941732
+  cookies:
+    - id: 8fb33d7a-1997-4ce4-967e-359fba995fda
+      key: JSESSIONID
+      value: 2AB107FAEC39C757EFF4F45F86E1C3A6
+      domain: localhost
+      path: /
+      secure: false
+      httpOnly: true
+      hostOnly: true
+environments:
+  name: Base Environment
+  meta:
+    id: env_2be4819f2520dc239c21fd5c6d1bbf3a85273466
+    created: 1772364109267
+    modified: 1772364109267
+    isPrivate: false
